@@ -38,7 +38,7 @@
     "hexo-word-counter": "0.2.2",
     "jsdelivr_url": "0.0.1",
     "sticker-heo": "2022.7.5",
-    "tar": "^7.5.13"
+    "tar": "^8.0.0"
   },
   "devDependencies": {
     "hexo-yam": "9.0.0"
