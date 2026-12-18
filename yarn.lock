@@ -420,7 +420,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vueuse/core@npm:^15.0.0":
+"@vueuse/core@npm:^15.1.0":
   version: 15.1.0
   resolution: "@vueuse/core@npm:15.1.0"
   dependencies:
@@ -449,26 +449,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@waline/api@npm:1.1.3":
-  version: 1.1.3
-  resolution: "@waline/api@npm:1.1.3"
-  checksum: 10c0/1912a0cad621b9de69cccf61b3f813af467c08fee5606890c6115601ba2b58aecde4498cd0d2fdac2a356115d740d9cf8fa79e7b0aefaba6b69eb6cbe496c631
+"@waline/api@npm:1.2.0":
+  version: 1.2.0
+  resolution: "@waline/api@npm:1.2.0"
+  checksum: 10c0/bb4f591865b9cbd22720f79b7db6e764a94ffde835d8c36f9162910058db9b2f6e7fd0574bc8bea31bfad3a590eefeceec793d73e8b37024466abf0c3d8df012
   languageName: node
   linkType: hard
 
-"@waline/client@npm:3.16.3":
-  version: 3.16.3
-  resolution: "@waline/client@npm:3.16.3"
+"@waline/client@npm:3.17.0":
+  version: 3.17.0
+  resolution: "@waline/client@npm:3.17.0"
   dependencies:
-    "@vueuse/core": "npm:^15.0.0"
-    "@waline/api": "npm:1.1.3"
+    "@vueuse/core": "npm:^15.1.0"
+    "@waline/api": "npm:1.2.0"
     "@webc.site/math": "npm:^0.1.41"
     autosize: "npm:^6.0.1"
-    marked: "npm:^18.1.2"
+    marked: "npm:^18.4.1"
     marked-highlight: "npm:^2.2.4"
     recaptcha-v3: "npm:^1.11.3"
-    vue: "npm:^3.5.44"
-  checksum: 10c0/e92cc6a814ffe795abfe0e1afd8e4ca8188a5f30b6a306ce71002f9f9581938c02005c4a89ce0277832e1cb9a0ff27eeeeb7a1a4a9ce2beb732dc9f9c1481f6d
+    vue: "npm:^3.5.47"
+  checksum: 10c0/0ca52720c3ac3ca03715ac92516db4292d07fa22fdcfc0b98b80fb326345be4f6d80332b1fce6e0415617ffff8aece933e2ca7a31a1402303ff474a7e5189557
   languageName: node
   linkType: hard
 
@@ -1859,7 +1859,7 @@ __metadata:
   dependencies:
     "@njzjz/hexo-sitemap": "npm:0.1.0"
     "@njzjz/icons": "npm:0.0.7"
-    "@waline/client": "npm:3.16.3"
+    "@waline/client": "npm:3.17.0"
     "@waline/hexo-next": "npm:3.0.1"
     hexo: "npm:7.3.0"
     hexo-extract-inline-scripts: "npm:0.0.3"
@@ -2497,12 +2497,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:^18.1.2":
-  version: 18.4.1
-  resolution: "marked@npm:18.4.1"
+"marked@npm:^18.4.1":
+  version: 18.4.2
+  resolution: "marked@npm:18.4.2"
   bin:
     marked: bin/marked.js
-  checksum: 10c0/83952c7edf1c3673e314cecdada4f63953053afcc50fee1f55cddb1afabb03f73b8d4b5ae61dbbc19c40fd80023abdb78d6a22a1565fc87432356c0928d19c1a
+  checksum: 10c0/e1ac4f2f9b5db5a3bed6ab63fc18d92ecf36af6e879f5d6caeb5828b07cc822c30bc4f4e9a92e533374c8345f681cd78ef89c314ce7af513ad5c66feb444124b
   languageName: node
   linkType: hard
 
@@ -3852,7 +3852,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue@npm:^3.5.44":
+"vue@npm:^3.5.47":
   version: 3.5.47
   resolution: "vue@npm:3.5.47"
   dependencies:
