@@ -449,26 +449,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@waline/api@npm:1.2.0":
-  version: 1.2.0
-  resolution: "@waline/api@npm:1.2.0"
-  checksum: 10c0/bb4f591865b9cbd22720f79b7db6e764a94ffde835d8c36f9162910058db9b2f6e7fd0574bc8bea31bfad3a590eefeceec793d73e8b37024466abf0c3d8df012
+"@waline/api@npm:1.3.0":
+  version: 1.3.0
+  resolution: "@waline/api@npm:1.3.0"
+  checksum: 10c0/ad01f122b74beb9f47f3ca3f16d669a0c9e23587a6fe975297d54d1c18413540f3a4511cd7faf8d295214fd36d22af73b3fa84176245a9f28b34bfe75b8ff6f2
   languageName: node
   linkType: hard
 
-"@waline/client@npm:3.17.0":
-  version: 3.17.0
-  resolution: "@waline/client@npm:3.17.0"
+"@waline/client@npm:3.18.0":
+  version: 3.18.0
+  resolution: "@waline/client@npm:3.18.0"
   dependencies:
     "@vueuse/core": "npm:^15.1.0"
-    "@waline/api": "npm:1.2.0"
+    "@waline/api": "npm:1.3.0"
     "@webc.site/math": "npm:^0.1.41"
     autosize: "npm:^6.0.1"
     marked: "npm:^18.4.1"
     marked-highlight: "npm:^2.2.4"
     recaptcha-v3: "npm:^1.11.3"
     vue: "npm:^3.5.47"
-  checksum: 10c0/0ca52720c3ac3ca03715ac92516db4292d07fa22fdcfc0b98b80fb326345be4f6d80332b1fce6e0415617ffff8aece933e2ca7a31a1402303ff474a7e5189557
+  checksum: 10c0/256513e6e85bcd9f0078f528c76d3f31e4b5225cc45e98b0425e44c89d444169688fa69ce3b487ff6ca8aee63c2aacb38b241e3be2313bb797c3c8c5f8e52faa
   languageName: node
   linkType: hard
 
@@ -1859,7 +1859,7 @@ __metadata:
   dependencies:
     "@njzjz/hexo-sitemap": "npm:0.1.0"
     "@njzjz/icons": "npm:0.0.7"
-    "@waline/client": "npm:3.17.0"
+    "@waline/client": "npm:3.18.0"
     "@waline/hexo-next": "npm:3.0.1"
     hexo: "npm:7.3.0"
     hexo-extract-inline-scripts: "npm:0.0.3"
